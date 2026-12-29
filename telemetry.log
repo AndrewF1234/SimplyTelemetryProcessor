@@ -1,0 +1,10 @@
+INFO Sensor-A Temperature=25
+INFO Sensor-B Temperature=27
+WARN Sensor-A Temperature=35
+ERROR Sensor-C Offline
+INFO Sensor-B Temperature=28
+ERROR Sensor-C Offline
+ERROR Sensor-D Timeout
+WARN Sensor-A Temperature=39
+ERROR Sensor-C Offline
+INFO Sensor-B Temperature=26
